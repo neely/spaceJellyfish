@@ -1,14 +1,14 @@
 {
- "fetched": 1795803029387,
+ "fetched": 1795884727182,
  "results": [
   {
    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "net": "2026-11-29T15:47:00Z",
-   "precision": "Minute",
+   "net": "2026-11-29T15:47:23Z",
+   "precision": "Second",
    "status": "Go",
    "statusName": "Go for Launch",
-   "lastUpdated": "2026-11-26T11:44:54Z",
+   "lastUpdated": "2026-11-28T16:47:14Z",
    "vehicle": "Falcon 9",
    "orbit": "LEO",
    "programs": [
