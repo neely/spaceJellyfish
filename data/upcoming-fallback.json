@@ -1,14 +1,14 @@
 {
- "fetched": 1795884727182,
+ "fetched": 1795971343484,
  "results": [
   {
    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
+   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
    "net": "2026-11-29T15:47:23Z",
    "precision": "Second",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "lastUpdated": "2026-11-28T16:47:14Z",
+   "status": "Deployed",
+   "statusName": "Payload Deployed",
+   "lastUpdated": "2026-11-29T16:53:21Z",
    "vehicle": "Falcon 9",
    "orbit": "LEO",
    "programs": [
@@ -355,23 +355,6 @@
    }
   },
   {
-   "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
-   "name": "Falcon 9 Block 5 | Haven-1",
-   "net": "2027-03-31T00:00:00Z",
-   "precision": "Quarter 1",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-01-20T20:07:01Z",
-   "vehicle": "Falcon 9",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
    "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
    "name": "Nova | AstroForge Autonomy-1 (Demo Flight)",
    "net": "2027-03-31T00:00:00Z",
@@ -386,6 +369,23 @@
    "pad": {
     "latitudeDeg": 28.49103,
     "longitudeDeg": -80.54687
+   }
+  },
+  {
+   "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
+   "name": "Falcon 9 Block 5 | Haven-1",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-01-20T20:07:01Z",
+   "vehicle": "Falcon 9",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
    }
   },
   {
