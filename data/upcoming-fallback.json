@@ -1,26 +1,6 @@
 {
- "fetched": 1795971343484,
+ "fetched": 1796073911890,
  "results": [
-  {
-   "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "net": "2026-11-29T15:47:23Z",
-   "precision": "Second",
-   "status": "Deployed",
-   "statusName": "Payload Deployed",
-   "lastUpdated": "2026-11-29T16:53:21Z",
-   "vehicle": "Falcon 9",
-   "orbit": "LEO",
-   "programs": [
-    "Commercial Resupply Services",
-    "International Space Station"
-   ],
-   "padName": "Space Launch Complex 40",
-   "pad": {
-    "latitudeDeg": 28.56194122,
-    "longitudeDeg": -80.57735736
-   }
-  },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "name": "Falcon 9 Block 5 | CHORUS",
@@ -39,74 +19,6 @@
    }
   },
   {
-   "id": "cb1762f0-90f4-4902-a5f6-655a7ade25bf",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer B",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-07-17T13:38:06Z",
-   "vehicle": "Falcon 9",
-   "orbit": "PO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
-   "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
-   "name": "Falcon 9 Block 5 | VICTUS SURGO",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2024-10-05T03:22:08Z",
-   "vehicle": "Falcon 9",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
-   "id": "c1bd775a-2fff-45bb-9726-765b69817c19",
-   "name": "Falcon Heavy | USSF-75",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2023-11-01T20:35:10Z",
-   "vehicle": "Falcon Heavy",
-   "orbit": "Direct-GEO",
-   "programs": [],
-   "padName": "Launch Complex 39A",
-   "pad": {
-    "latitudeDeg": 28.60822681,
-    "longitudeDeg": -80.60428186
-   }
-  },
-  {
-   "id": "71df1dd0-d658-4762-b0bc-0fca6886aea7",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-10-17T08:28:07Z",
-   "vehicle": "Falcon 9",
-   "orbit": "PO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
    "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
    "net": "2026-12-31T00:00:00Z",
@@ -114,23 +26,6 @@
    "status": "TBD",
    "statusName": "To Be Determined",
    "lastUpdated": "2026-11-05T18:03:47Z",
-   "vehicle": "Falcon 9",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Space Launch Complex 40",
-   "pad": {
-    "latitudeDeg": 28.56194122,
-    "longitudeDeg": -80.57735736
-   }
-  },
-  {
-   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Quarter 4",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-10-15T12:12:53Z",
    "vehicle": "Falcon 9",
    "orbit": "LEO",
    "programs": [],
@@ -169,23 +64,6 @@
    "lastUpdated": "2025-12-17T00:01:28Z",
    "vehicle": "Falcon 9",
    "orbit": "Direct-GEO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
-   "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-07-17T13:37:48Z",
-   "vehicle": "Falcon 9",
-   "orbit": "PO",
    "programs": [],
    "padName": "Unknown Pad",
    "pad": {
@@ -264,6 +142,25 @@
    "pad": {
     "latitudeDeg": 28.56194122,
     "longitudeDeg": -80.57735736
+   }
+  },
+  {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-11-29T17:22:58Z",
+   "vehicle": "Falcon 9",
+   "orbit": "LEO",
+   "programs": [
+    "Amazon Leo"
+   ],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
    }
   },
   {
@@ -352,6 +249,23 @@
    "pad": {
     "latitudeDeg": 28.4705556,
     "longitudeDeg": -80.542194
+   }
+  },
+  {
+   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
+   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-11-29T17:21:43Z",
+   "vehicle": "Falcon 9",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Space Launch Complex 40",
+   "pad": {
+    "latitudeDeg": 28.56194122,
+    "longitudeDeg": -80.57735736
    }
   },
   {
@@ -525,6 +439,93 @@
    "pad": {
     "latitudeDeg": 28.458,
     "longitudeDeg": -80.528
+   }
+  },
+  {
+   "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
+   "name": "Falcon 9 Block 5 | KOMPSAT-7A",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-07-08T00:28:01Z",
+   "vehicle": "Falcon 9",
+   "orbit": "SSO",
+   "programs": [],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
+   }
+  },
+  {
+   "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
+   "name": "Falcon 9 Block 5 | VICTUS SURGO",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Year Half 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-11-30T18:45:42Z",
+   "vehicle": "Falcon 9",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
+   }
+  },
+  {
+   "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
+   "name": "Vulcan VC4S | NROL-88",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Fiscal Year",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2025-10-04T20:34:49Z",
+   "vehicle": "Vulcan VC4S",
+   "orbit": "N/A",
+   "programs": [],
+   "padName": "Space Launch Complex 41",
+   "pad": {
+    "latitudeDeg": 28.58341025,
+    "longitudeDeg": -80.58303644
+   }
+  },
+  {
+   "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
+   "name": "Starship | SpaceX HLS LEO Demo",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-08-22T00:37:57Z",
+   "vehicle": "Starship",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Launch Complex 39A Starship Pad",
+   "pad": {
+    "latitudeDeg": 28.60822681,
+    "longitudeDeg": -80.60428186
+   }
+  },
+  {
+   "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
+   "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Quarter 2",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-11-09T21:03:41Z",
+   "vehicle": "Vulcan VC4L",
+   "orbit": "LEO",
+   "programs": [
+    "Commercial Resupply Services"
+   ],
+   "padName": "Space Launch Complex 41",
+   "pad": {
+    "latitudeDeg": 28.58341025,
+    "longitudeDeg": -80.58303644
    }
   }
  ]
