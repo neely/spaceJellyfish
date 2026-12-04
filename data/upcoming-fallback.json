@@ -1,14 +1,14 @@
 {
- "fetched": 1796292789356,
+ "fetched": 1796403526091,
  "results": [
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "name": "Falcon 9 Block 5 | CHORUS",
    "net": "2026-12-04T12:55:00Z",
    "precision": "Minute",
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "lastUpdated": "2026-12-02T20:29:33Z",
+   "status": "Deployed",
+   "statusName": "Payload Deployed",
+   "lastUpdated": "2026-12-04T16:17:44Z",
    "vehicle": "Falcon 9",
    "orbit": "LEO",
    "programs": [],
@@ -371,6 +371,23 @@
    }
   },
   {
+   "id": "104004ff-a363-441a-8aa5-9b363080d05b",
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer C",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Quarter 2",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-01-11T10:39:33Z",
+   "vehicle": "Falcon 9",
+   "orbit": "PO",
+   "programs": [],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
+   }
+  },
+  {
    "id": "f3763818-4d71-403d-a10d-aa549c859b5d",
    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer J",
    "net": "2027-06-30T00:00:00Z",
@@ -459,23 +476,6 @@
    }
   },
   {
-   "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
-   "name": "Falcon 9 Block 5 | VICTUS SURGO",
-   "net": "2027-06-30T00:00:00Z",
-   "precision": "Year Half 1",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-11-30T18:45:42Z",
-   "vehicle": "Falcon 9",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
    "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
    "name": "Vulcan VC4S | NROL-88",
    "net": "2027-06-30T00:00:00Z",
@@ -493,6 +493,23 @@
    }
   },
   {
+   "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
+   "name": "Falcon 9 Block 5 | VICTUS SURGO",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Year Half 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-11-30T18:45:42Z",
+   "vehicle": "Falcon 9",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
+   }
+  },
+  {
    "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
    "name": "Starship | SpaceX HLS LEO Demo",
    "net": "2027-06-30T00:00:00Z",
@@ -507,25 +524,6 @@
    "pad": {
     "latitudeDeg": 28.60822681,
     "longitudeDeg": -80.60428186
-   }
-  },
-  {
-   "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
-   "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
-   "net": "2027-06-30T00:00:00Z",
-   "precision": "Quarter 2",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-11-09T21:03:41Z",
-   "vehicle": "Vulcan VC4L",
-   "orbit": "LEO",
-   "programs": [
-    "Commercial Resupply Services"
-   ],
-   "padName": "Space Launch Complex 41",
-   "pad": {
-    "latitudeDeg": 28.58341025,
-    "longitudeDeg": -80.58303644
    }
   }
  ]
