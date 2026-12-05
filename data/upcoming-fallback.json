@@ -1,23 +1,6 @@
 {
- "fetched": 1796403526091,
+ "fetched": 1796490775327,
  "results": [
-  {
-   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "name": "Falcon 9 Block 5 | CHORUS",
-   "net": "2026-12-04T12:55:00Z",
-   "precision": "Minute",
-   "status": "Deployed",
-   "statusName": "Payload Deployed",
-   "lastUpdated": "2026-12-04T16:17:44Z",
-   "vehicle": "Falcon 9",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Space Launch Complex 40",
-   "pad": {
-    "latitudeDeg": 28.56194122,
-    "longitudeDeg": -80.57735736
-   }
-  },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
    "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
@@ -459,23 +442,6 @@
    }
   },
   {
-   "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
-   "name": "Falcon 9 Block 5 | KOMPSAT-7A",
-   "net": "2027-06-30T00:00:00Z",
-   "precision": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-07-08T00:28:01Z",
-   "vehicle": "Falcon 9",
-   "orbit": "SSO",
-   "programs": [],
-   "padName": "Unknown Pad",
-   "pad": {
-    "latitudeDeg": 28.458,
-    "longitudeDeg": -80.528
-   }
-  },
-  {
    "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
    "name": "Vulcan VC4S | NROL-88",
    "net": "2027-06-30T00:00:00Z",
@@ -490,6 +456,23 @@
    "pad": {
     "latitudeDeg": 28.58341025,
     "longitudeDeg": -80.58303644
+   }
+  },
+  {
+   "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
+   "name": "Falcon 9 Block 5 | KOMPSAT-7A",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-07-08T00:28:01Z",
+   "vehicle": "Falcon 9",
+   "orbit": "SSO",
+   "programs": [],
+   "padName": "Unknown Pad",
+   "pad": {
+    "latitudeDeg": 28.458,
+    "longitudeDeg": -80.528
    }
   },
   {
@@ -524,6 +507,25 @@
    "pad": {
     "latitudeDeg": 28.60822681,
     "longitudeDeg": -80.60428186
+   }
+  },
+  {
+   "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
+   "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
+   "net": "2027-06-30T00:00:00Z",
+   "precision": "Quarter 2",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-11-09T21:03:41Z",
+   "vehicle": "Vulcan VC4L",
+   "orbit": "LEO",
+   "programs": [
+    "Commercial Resupply Services"
+   ],
+   "padName": "Space Launch Complex 41",
+   "pad": {
+    "latitudeDeg": 28.58341025,
+    "longitudeDeg": -80.58303644
    }
   }
  ]
