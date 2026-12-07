@@ -1,5 +1,5 @@
 {
- "fetched": 1796490775327,
+ "fetched": 1796680302643,
  "results": [
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -52,23 +52,6 @@
    "pad": {
     "latitudeDeg": 28.458,
     "longitudeDeg": -80.528
-   }
-  },
-  {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-06T00:00:00Z",
-   "precision": "Day",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-11-09T18:22:21Z",
-   "vehicle": "Falcon Heavy",
-   "orbit": "LO",
-   "programs": [],
-   "padName": "Launch Complex 39A",
-   "pad": {
-    "latitudeDeg": 28.60822681,
-    "longitudeDeg": -80.60428186
    }
   },
   {
@@ -128,6 +111,23 @@
    }
   },
   {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-12-07T06:01:51Z",
+   "vehicle": "Falcon Heavy",
+   "orbit": "LO",
+   "programs": [],
+   "padName": "Launch Complex 39A",
+   "pad": {
+    "latitudeDeg": 28.60822681,
+    "longitudeDeg": -80.60428186
+   }
+  },
+  {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
    "net": "2027-01-31T00:00:00Z",
@@ -178,6 +178,26 @@
    "pad": {
     "latitudeDeg": 28.458,
     "longitudeDeg": -80.528
+   }
+  },
+  {
+   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-12-06T23:17:33Z",
+   "vehicle": "Starship",
+   "orbit": "LEO",
+   "programs": [
+    "SpaceX Starship",
+    "Starlink"
+   ],
+   "padName": "Launch Complex 39A Starship Pad",
+   "pad": {
+    "latitudeDeg": 28.60822681,
+    "longitudeDeg": -80.60428186
    }
   },
   {
@@ -507,25 +527,6 @@
    "pad": {
     "latitudeDeg": 28.60822681,
     "longitudeDeg": -80.60428186
-   }
-  },
-  {
-   "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
-   "name": "Vulcan VC4L | Dream Chaser CRS 2 Flight 1",
-   "net": "2027-06-30T00:00:00Z",
-   "precision": "Quarter 2",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-11-09T21:03:41Z",
-   "vehicle": "Vulcan VC4L",
-   "orbit": "LEO",
-   "programs": [
-    "Commercial Resupply Services"
-   ],
-   "padName": "Space Launch Complex 41",
-   "pad": {
-    "latitudeDeg": 28.58341025,
-    "longitudeDeg": -80.58303644
    }
   }
  ]
