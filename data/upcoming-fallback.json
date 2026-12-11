@@ -1,5 +1,5 @@
 {
- "fetched": 1796858802462,
+ "fetched": 1796952749275,
  "results": [
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -8,7 +8,7 @@
    "precision": "Minute",
    "status": "Go",
    "statusName": "Go for Launch",
-   "lastUpdated": "2026-12-09T19:54:01Z",
+   "lastUpdated": "2026-12-10T14:52:24Z",
    "vehicle": "Falcon 9",
    "orbit": "LEO",
    "programs": [
@@ -198,6 +198,23 @@
    "pad": {
     "latitudeDeg": 28.60822681,
     "longitudeDeg": -80.60428186
+   }
+  },
+  {
+   "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
+   "name": "New Glenn | BlueBird 17-19 (Block 2 #12-14)",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-12-10T13:43:16Z",
+   "vehicle": "New Glenn",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Launch Complex 36A",
+   "pad": {
+    "latitudeDeg": 28.4705556,
+    "longitudeDeg": -80.542194
    }
   },
   {
@@ -510,23 +527,6 @@
    "pad": {
     "latitudeDeg": 28.458,
     "longitudeDeg": -80.528
-   }
-  },
-  {
-   "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
-   "name": "Starship | SpaceX HLS LEO Demo",
-   "net": "2027-06-30T00:00:00Z",
-   "precision": "Month",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-08-22T00:37:57Z",
-   "vehicle": "Starship",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Launch Complex 39A Starship Pad",
-   "pad": {
-    "latitudeDeg": 28.60822681,
-    "longitudeDeg": -80.60428186
    }
   }
  ]
