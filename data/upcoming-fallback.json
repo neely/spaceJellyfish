@@ -1,5 +1,5 @@
 {
- "fetched": 1797392618625,
+ "fetched": 1797447368061,
  "results": [
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -289,23 +289,6 @@
    }
   },
   {
-   "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
-   "name": "Nova | AstroForge Autonomy-1 (Demo Flight)",
-   "net": "2027-03-31T00:00:00Z",
-   "precision": "Quarter 1",
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "lastUpdated": "2026-09-22T16:07:42Z",
-   "vehicle": "Nova",
-   "orbit": "LEO",
-   "programs": [],
-   "padName": "Space Launch Complex 14",
-   "pad": {
-    "latitudeDeg": 28.49103,
-    "longitudeDeg": -80.54687
-   }
-  },
-  {
    "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
    "name": "Falcon 9 Block 5 | Haven-1",
    "net": "2027-03-31T00:00:00Z",
@@ -320,6 +303,23 @@
    "pad": {
     "latitudeDeg": 28.458,
     "longitudeDeg": -80.528
+   }
+  },
+  {
+   "id": "260a062e-ddff-410f-a17a-cc3241a5df47",
+   "name": "Nova | AstroForge Autonomy-1 (Demo Flight)",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Quarter 1",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "lastUpdated": "2026-09-22T16:07:42Z",
+   "vehicle": "Nova",
+   "orbit": "LEO",
+   "programs": [],
+   "padName": "Space Launch Complex 14",
+   "pad": {
+    "latitudeDeg": 28.49103,
+    "longitudeDeg": -80.54687
    }
   },
   {
