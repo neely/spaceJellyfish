@@ -1,5 +1,5 @@
 {
- "fetched": 1798484386567,
+ "fetched": 1798561839191,
  "results": [
   {
    "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -109,8 +109,8 @@
    "programs": [],
    "padName": "Launch Complex 36A",
    "pad": {
-    "latitudeDeg": 28.4705556,
-    "longitudeDeg": -80.542194
+    "latitudeDeg": 28.471819,
+    "longitudeDeg": -80.538195
    }
   },
   {
@@ -137,7 +137,7 @@
    "precision": "Quarter 1",
    "status": "TBD",
    "statusName": "To Be Determined",
-   "lastUpdated": "2026-08-13T20:57:20Z",
+   "lastUpdated": "2026-12-28T21:02:15Z",
    "vehicle": "Falcon 9",
    "orbit": "LO",
    "programs": [],
@@ -177,8 +177,8 @@
    "programs": [],
    "padName": "Space Launch Complex 14",
    "pad": {
-    "latitudeDeg": 28.49103,
-    "longitudeDeg": -80.54687
+    "latitudeDeg": 28.491125,
+    "longitudeDeg": -80.547175
    }
   },
   {
@@ -211,8 +211,8 @@
    "programs": [],
    "padName": "Launch Complex 36A",
    "pad": {
-    "latitudeDeg": 28.4705556,
-    "longitudeDeg": -80.542194
+    "latitudeDeg": 28.471819,
+    "longitudeDeg": -80.538195
    }
   },
   {
@@ -282,8 +282,8 @@
    "programs": [],
    "padName": "Launch Complex 36A",
    "pad": {
-    "latitudeDeg": 28.4705556,
-    "longitudeDeg": -80.542194
+    "latitudeDeg": 28.471819,
+    "longitudeDeg": -80.538195
    }
   },
   {
@@ -401,8 +401,8 @@
    "programs": [],
    "padName": "Launch Complex 36A",
    "pad": {
-    "latitudeDeg": 28.4705556,
-    "longitudeDeg": -80.542194
+    "latitudeDeg": 28.471819,
+    "longitudeDeg": -80.538195
    }
   },
   {
